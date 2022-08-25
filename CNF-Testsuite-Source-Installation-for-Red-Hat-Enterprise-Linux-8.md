@@ -1,7 +1,7 @@
 ## Compiling cnf-testsuite on RHEL 8 from source
 
 ### Install crystal using snapd
-The crystal RHEL RPM repositories no longer exist (at time of writing) to install crystal via RPM so the next option is to setup snapd to install crystal (unless you want to compile from source, you'll want to follow the [crystal-lang.org instructions](https://crystal-lang.org/install/).
+The crystal RHEL RPM repositories no longer exist (at time of writing) to install crystal via RPM so the next option is to setup snapd to install crystal (unless you want to compile from source, in which case you'll want to follow the [crystal-lang.org instructions](https://crystal-lang.org/install/)).
 
 - First you need to enable the EPEL repository:
 ```
