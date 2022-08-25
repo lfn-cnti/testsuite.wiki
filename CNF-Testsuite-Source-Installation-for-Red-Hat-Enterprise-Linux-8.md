@@ -49,8 +49,6 @@ sudo systemctl start docker
 ```
 
 ### Clone the cnf-testsuite repository
-Now pull down the cnf-testsuite source code.
-
 - Use git to pull down the source with:
 ```
 git clone https://github.com/cncf/cnf-testsuite.git
