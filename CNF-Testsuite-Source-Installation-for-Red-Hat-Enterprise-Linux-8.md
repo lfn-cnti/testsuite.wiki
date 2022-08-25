@@ -83,6 +83,6 @@ shards install
 ```
 crystal build src/cnf-testsuite.cr
 ```
-- You should now have a working binary unless you got compile errors. You can verify the binary by running `./cnf-testsuite version` to print the version and then proceed with `./cnf-testsuite setup` to run the setup and pre-req checks.
+- You should now have a working binary unless you got compile errors. You can verify the binary by running `./cnf-testsuite version` to print the version and then proceed with `./cnf-testsuite setup` to run the setup and pre-req checks. Setup should tell you if you're missing any other required commands or binaries (kubectl, etc) that are outlined in [INSTALL.md guide](https://github.com/cncf/cnf-testsuite/blob/main/INSTALL.md#pre-requisites).
 
 From that point on you can follow the quick install steps by clicking [here](https://github.com/cncf/cnf-testsuite#to-give-it-a-try-immediately-you-can-use-these-quick-install-steps).
