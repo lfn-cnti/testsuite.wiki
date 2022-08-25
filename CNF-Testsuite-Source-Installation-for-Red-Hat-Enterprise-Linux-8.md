@@ -67,7 +67,7 @@ development_dependencies:
     github: crystal-ameba/ameba
     version: ~> 0.14.3
 ```
-to version 1.0.1:
+- to version 1.0.1:
 ```
 development_dependencies:
   ameba:
