@@ -34,18 +34,18 @@ sudo rpm -Uvh https://vault.centos.org/centos/8/PowerTools/x86_64/os/Packages/li
 ```
 - Uninstall podman if installed and then install the docker repo:
 ```
-dnf remove podman -y
-dnf config-manager --add-repo=https://download.docker.com/linux/centos/docker-ce.repo
+sudo dnf remove podman -y
+sudo dnf config-manager --add-repo=https://download.docker.com/linux/centos/docker-ce.repo
 ```
 - Now get a list of available versions to choose from:
 ```
-dnf list docker-ce --showduplicates | sort -r
+sudo dnf list docker-ce --showduplicates | sort -r
 ```
 Now install the version (we went with the latest at the time of writing), enable and start docker:
 ```
-dnf install docker-ce-3:20.10.17-3.el8
-systemctl enable docker
-systemctl start docker
+sudo dnf install docker-ce-3:20.10.17-3.el8
+sudo systemctl enable docker
+sudo systemctl start docker
 ```
 
 ### Clone the cnf-testsuite repository
