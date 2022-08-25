@@ -22,7 +22,7 @@ sudo snap install crystal --classic
 ```
 
 ### Install other package requirements along with official Docker (removing podman if installed):
-You'll need git to pull down the cnf-testsuite source from github.
+You'll need git to pull down the cnf-testsuite source from github. One of the tests requires kind which requires docker. Currently kind seems to error when creating clusters using Red Hat's podman alternative to docker. 
 
 - Install git and other required RPMs that will be required by crystal and shards modules:
 ```
