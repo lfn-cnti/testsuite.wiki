@@ -32,7 +32,7 @@ One of the tests requires kind which requires docker. Currently kind seems to er
 
 - Install git and other required RPMs that will be required by crystal and shards modules:
 ```
-sudo dnf install git pcre-devel.x86_64 libevent-devel.x86_64 gcc make
+sudo dnf install git pcre-devel.x86_64 libevent-devel.x86_64 gcc make openssl-devel
 ```
 - If you have subscription management access to the Code Ready Builder repository, you can enable that repo to install `libyaml-devel` package but in our case, we didn't so we just pulled down the CentOS 8 rpm for libyaml-devel that is required with the following command:
 ```
