@@ -16,6 +16,12 @@ sudo dnf install snapd
 cd /
 sudo ln -s /var/lib/snapd/snap snap
 ```
+
+- Start snapd
+```
+service start snapd
+```
+
 - Now you can install crystal with:
 ```
 sudo snap install crystal --classic
